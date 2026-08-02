@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interview Sheets</title>
+<link rel="stylesheet" href="style.css">
+<script>
+  try {
+    var t = localStorage.getItem('theme');
+    if (t) document.documentElement.setAttribute('data-theme', t);
+  } catch (e) {}
+</script>
+</head>
+<body>
+<div class="app">
+  <button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle sidebar" aria-expanded="true">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 3L11 8L6 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme">
+    <svg class="icon-sun" width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="3.2" stroke="currentColor" stroke-width="1.4"/><path d="M8 1.2V3M8 13V14.8M1.2 8H3M13 8H14.8M3.3 3.3L4.6 4.6M11.4 11.4L12.7 12.7M3.3 12.7L4.6 11.4M11.4 4.6L12.7 3.3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+    <svg class="icon-moon" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.5 9.5A5.8 5.8 0 116.5 2.5a4.6 4.6 0 107 7z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+  </button>
+  <aside id="sidebar" class="sidebar">
+    <div class="sidebar-header">
+      <h1>Interview Sheets</h1>
+      <div class="sheet-select-wrap">
+        <select id="sheet-select"></select>
+        <svg class="sheet-select-chevron" width="11" height="11" viewBox="0 0 16 16" fill="none"><path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+    </div>
+    <nav id="question-list" class="question-list"></nav>
+  </aside>
+  <div id="sidebar-resizer" class="sidebar-resizer"></div>
+  <main class="content">
+    <div class="content-inner">
+      <div id="empty-state" class="empty-state">Pick a question from the sidebar.</div>
+      <article id="qa" class="qa" hidden>
+        <p class="qa-meta"><span id="qa-index"></span> <span id="qa-difficulty" class="badge"></span></p>
+        <h2 id="qa-question"></h2>
+        <div id="qa-answer" class="answer"></div>
+      </article>
+    </div>
+  </main>
+</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

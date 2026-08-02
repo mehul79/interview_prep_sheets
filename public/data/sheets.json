@@ -1,0 +1,23 @@
+[
+  {
+    "id": "javascript-interview-questions",
+    "name": "JavaScript Interview Questions",
+    "description": "Comprehensive interview questions covering Core JavaScript, ES6 features, and Async patterns.",
+    "count": 41,
+    "file": "javascript-interview-questions.json"
+  },
+  {
+    "id": "react-interview-questions",
+    "name": "React.js Interview Questions",
+    "description": "Comprehensive interview questions covering React Core, Hooks, State Management, and advanced patterns.",
+    "count": 40,
+    "file": "react-interview-questions.json"
+  },
+  {
+    "id": "node-js-express-interview-questions",
+    "name": "Node.js & Express Interview Questions",
+    "description": "Comprehensive interview questions covering Node.js architecture, Express.js, and backend best practices.",
+    "count": 40,
+    "file": "node-js-express-interview-questions.json"
+  }
+]
