@@ -23,8 +23,8 @@
   {
     "id": "backend-interview-questions",
     "name": "Backend Interview Questions",
-    "description": "50 backend developer interview questions from roadmap.sh, spanning beginner fundamentals through advanced distributed-systems design.",
-    "count": 50,
+    "description": "69 backend developer interview questions spanning beginner fundamentals through advanced distributed-systems design — 50 sourced from roadmap.sh, 19 added to cover gaps.",
+    "count": 69,
     "file": "backend-interview-questions.json"
   },
   {
