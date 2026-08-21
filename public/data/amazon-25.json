@@ -1,0 +1,109 @@
+{
+  "id": "amazon-25",
+  "name": "Amazon 25",
+  "description": "25 coding interview questions asked of backend developers at Amazon, each with an approach hint and a sample answer.",
+  "source": "https://www.jobaajlearnings.com/blog/top-25-coding-interview-questions-for-backend-developers-at-amazon",
+  "scrapedAt": "2026-08-21T00:00:00.000Z",
+  "questions": [
+    {
+      "question": "What is the difference between a process and a thread?",
+      "answer": "##### How to Approach\n\nExplain that a process is an independent program that runs in its own memory space, while a thread is a smaller unit of a process that shares the process's memory space.\n\n##### Sample Answer\n\nA process is a program running independently with its own memory space, whereas a thread is a smaller unit of execution within a process that shares the same memory space. Threads are often used for concurrent operations, which makes them more lightweight than processes."
+    },
+    {
+      "question": "Explain the concept of a hash table and how it works.",
+      "answer": "##### How to Approach\n\nDiscuss how a hash table stores key-value pairs, uses a hash function to compute an index, and handles collisions.\n\n##### Sample Answer\n\nA hash table is a data structure that maps keys to values. It uses a hash function to compute an index from the key and stores the value in the corresponding position. If two keys hash to the same index, this is called a collision, and it can be handled using chaining or open addressing."
+    },
+    {
+      "question": "What is the difference between a queue and a stack?",
+      "answer": "##### How to Approach\n\nA queue follows FIFO (First In, First Out) while a stack follows LIFO (Last In, First Out).\n\n##### Sample Answer\n\nA queue follows the FIFO principle, meaning the first element added is the first one removed. It’s commonly used in scenarios like task scheduling. A stack, on the other hand, follows LIFO, meaning the last element added is the first one removed. This is useful for undo operations in software."
+    },
+    {
+      "question": "What is a deadlock, and how can you prevent it?",
+      "answer": "##### How to Approach\n\nExplain that a deadlock occurs when two or more threads are waiting for each other to release resources, causing them to be stuck indefinitely.\n\n##### Sample Answer\n\nA deadlock happens when two threads are each waiting for the other to release a resource, causing both to be stuck forever. To prevent deadlocks, we can use techniques like acquiring resources in a predefined order or using timeout mechanisms to avoid waiting indefinitely."
+    },
+    {
+      "question": "Explain the difference between synchronous and asynchronous programming.",
+      "answer": "##### How to Approach\n\nSynchronous programming executes code sequentially, while asynchronous programming allows tasks to run concurrently, improving efficiency.\n\n##### Sample Answer\n\nIn synchronous programming, each task is executed one after the other. This can block operations, as the program has to wait for one task to finish before starting the next. In asynchronous programming, tasks can run concurrently, which improves efficiency by allowing the program to process other tasks while waiting for a resource to respond."
+    },
+    {
+      "question": "How do you ensure data consistency in a distributed system?",
+      "answer": "##### How to Approach\n\nDiscuss the CAP theorem (Consistency, Availability, Partition Tolerance) and strategies like eventual consistency, two-phase commit, and distributed transactions.\n\n##### Sample Answer\n\nTo ensure data consistency in a distributed system, we need to strike a balance between Consistency, Availability, and Partition Tolerance as per the CAP theorem. In scenarios where consistency is critical, I use techniques like two-phase commit or distributed transactions. However, if high availability is prioritized, I may implement eventual consistency to allow the system to continue functioning even during network partitions."
+    },
+    {
+      "question": "How do you design a URL shortening service (like bit.ly)?",
+      "answer": "##### How to Approach\n\nDiscuss the hashing mechanism for generating unique short URLs and how to handle scalability and collisions.\n\n##### Sample Answer\n\nTo design a URL shortening service, I would generate a unique hash for each URL using a base62 encoding to minimize the URL length. The hash will be stored in a database that maps the shortened URL to the original URL. To ensure scalability, I would use sharding and load balancing across multiple servers to handle high traffic and large amounts of data."
+    },
+    {
+      "question": "What is the time complexity of various sorting algorithms?",
+      "answer": "##### How to Approach\n\nExplain the time complexities of common sorting algorithms such as QuickSort, MergeSort, and BubbleSort.\n\n##### Sample Answer\n\nThe time complexity of QuickSort is O(n log n) on average, making it one of the fastest sorting algorithms. MergeSort also has a time complexity of O(n log n) and is stable, making it suitable for linked lists. BubbleSort has a time complexity of O(n²), making it inefficient for large datasets."
+    },
+    {
+      "question": "How do you handle concurrency in a multi-threaded application?",
+      "answer": "##### How to Approach\n\nTalk about using mutexes, semaphores, and locks to prevent race conditions and ensure data integrity.\n\n##### Sample Answer\n\nTo handle concurrency in a multi-threaded application, I use mutexes and semaphores to ensure that only one thread can access shared resources at a time. I also minimize the use of shared mutable data to prevent race conditions and use locks to synchronize thread access to critical sections of the code."
+    },
+    {
+      "question": "What is the difference between SQL and NoSQL databases?",
+      "answer": "##### How to Approach\n\nExplain that SQL databases are relational and use structured tables, while NoSQL databases are non-relational and flexible, often used for large, unstructured data.\n\n##### Sample Answer\n\nSQL databases are relational and store data in tables with a fixed schema, making them great for structured data and complex queries. NoSQL databases, on the other hand, are non-relational and are more flexible, often schema-less, which allows them to handle large, unstructured data like logs, social media posts, and user-generated content."
+    },
+    {
+      "question": "How would you optimize a slow-running query in SQL?",
+      "answer": "##### How to Approach\n\nDiscuss techniques like indexing, query optimization, and denormalization.\n\n##### Sample Answer\n\nTo optimize a slow-running query in SQL, I would start by examining the query execution plan to identify bottlenecks. I would then apply indexing on frequently queried columns to improve lookup speed. In some cases, I might use denormalization to reduce the need for complex joins, thus speeding up query execution."
+    },
+    {
+      "question": "What are some common pitfalls when working with distributed systems?",
+      "answer": "##### How to Approach\n\nDiscuss issues like network latency, data consistency, partition tolerance, and fault tolerance.\n\n##### Sample Answer\n\nSome common pitfalls when working with distributed systems include network latency, which can affect performance, and data consistency, where it can be difficult to ensure all nodes have the same data. Handling partition tolerance is also challenging, as network partitions can lead to inconsistent data. I mitigate these issues by using strategies like eventual consistency and replication for fault tolerance."
+    },
+    {
+      "question": "What is the difference between a primary key and a foreign key in a database?",
+      "answer": "##### How to Approach\n\nExplain that a primary key uniquely identifies each record, while a foreign key establishes a relationship between two tables.\n\n##### Sample Answer\n\nA primary key uniquely identifies each record in a database table, ensuring that no two rows have the same key. A foreign key, on the other hand, is a column that creates a relationship between two tables by referencing the primary key in another table, ensuring referential integrity."
+    },
+    {
+      "question": "How would you handle version control in a large-scale application?",
+      "answer": "##### How to Approach\n\nDiscuss tools like Git, branching strategies, and CI/CD pipelines.\n\n##### Sample Answer\n\nI use Git for version control and follow a branching strategy like Git Flow to ensure code is well-organized. I prefer creating feature branches for new functionality, and use pull requests to review code before merging it. For large-scale applications, I ensure continuous integration and deployment (CI/CD pipelines) are in place to automatically test and deploy code, ensuring faster and safer releases."
+    },
+    {
+      "question": "What are microservices, and how do they compare to monolithic architectures?",
+      "answer": "##### How to Approach\n\nExplain that microservices are small, independent services, while monolithic architectures are single, tightly-coupled applications.\n\n##### Sample Answer\n\nMicroservices are small, independent services that communicate over a network, each responsible for a specific function. This allows for more flexibility, scalability, and easier maintenance. In contrast, monolithic architectures are single, large applications where all the components are tightly integrated. Microservices are generally more scalable, but managing multiple services can be complex."
+    },
+    {
+      "question": "How do you ensure your code is both efficient and maintainable?",
+      "answer": "##### How to Approach\n\nDiscuss practices like writing clean, modular code, optimizing performance, and writing unit tests.\n\n##### Sample Answer\n\nI ensure my code is efficient by analyzing time and space complexity during the design phase. I also focus on writing clean, modular code with meaningful comments and unit tests to ensure it’s maintainable in the long run. I often refactor code to improve readability and reduce duplication, making it easier for others to maintain."
+    },
+    {
+      "question": "How do you approach debugging complex issues in production?",
+      "answer": "##### How to Approach\n\nTalk about your approach to identifying the root cause using logs, metrics, and replicating the issue in a test environment.\n\n##### Sample Answer\n\nTo debug complex issues in production, I start by examining system logs to identify any error messages or patterns that could point to the problem. I also analyze metrics like response time and resource usage. If the issue is still unclear, I replicate it in a staging environment using the same conditions to isolate the root cause."
+    },
+    {
+      "question": "What is the difference between an abstract class and an interface in Java?",
+      "answer": "##### How to Approach\n\nExplain that an abstract class can provide method implementations, while an interface only defines method signatures.\n\n##### Sample Answer\n\nAn abstract class can provide both abstract (unimplemented) methods and concrete (implemented) methods, whereas an interface only defines method signatures without any implementation. I typically use an interface when I need to define a contract that multiple classes will implement, and an abstract class when I want to provide some shared functionality while leaving room for subclasses to implement specific behavior."
+    },
+    {
+      "question": "What is a RESTful API, and how do you design one?",
+      "answer": "##### How to Approach\n\nExplain that a RESTful API follows principles like statelessness, resource-based design, and uses HTTP methods (GET, POST, PUT, DELETE).\n\n##### Sample Answer\n\nA RESTful API follows principles like statelessness and resource-based design. It uses standard HTTP methods such as GET for retrieving data, POST for creating data, PUT for updating data, and DELETE for removing data. When designing a RESTful API, I ensure the endpoints are intuitive, the responses are in JSON format, and the API adheres to proper HTTP status codes."
+    },
+    {
+      "question": "What is a cache, and how do you implement caching in a backend system?",
+      "answer": "##### How to Approach\n\nExplain that a cache temporarily stores frequently accessed data to reduce access times, and describe strategies like in-memory caches (e.g., Redis).\n\n##### Sample Answer\n\nA cache stores frequently accessed data in memory to reduce latency and improve performance. In backend systems, I typically use Redis or Memcached as an in-memory cache. I also implement cache expiration policies and use cache invalidation strategies to ensure that stale data doesn’t get served to users."
+    },
+    {
+      "question": "What is the difference between horizontal and vertical scaling?",
+      "answer": "##### How to Approach\n\nExplain that horizontal scaling involves adding more machines to handle increased load, while vertical scaling involves upgrading the capacity of a single machine.\n\n##### Sample Answer\n\nHorizontal scaling involves adding more machines or nodes to distribute the load, while vertical scaling involves increasing the capacity (like CPU or RAM) of a single machine. Horizontal scaling is preferred for large systems because it offers more flexibility and redundancy."
+    },
+    {
+      "question": "How do you implement authentication and authorization in a backend application?",
+      "answer": "##### How to Approach\n\nDiscuss JWT (JSON Web Tokens) for authentication and role-based access control (RBAC) for authorization.\n\n##### Sample Answer\n\nI implement authentication using JWT to verify users and create sessions securely. For authorization, I use role-based access control (RBAC), where I assign roles to users and restrict access to resources based on their roles."
+    },
+    {
+      "question": "How would you design a real-time messaging system?",
+      "answer": "##### How to Approach\n\nExplain how you would use web sockets for real-time communication and message queues to handle messages asynchronously.\n\n##### Sample Answer\n\nTo design a real-time messaging system, I would use WebSockets for real-time communication between clients and servers. For scalability and ensuring message delivery, I would use message queues like RabbitMQ to handle messages asynchronously and distribute them to the right clients."
+    },
+    {
+      "question": "What is the purpose of an index in a database, and how does it work?",
+      "answer": "##### How to Approach\n\nExplain that an index speeds up data retrieval by creating a sorted copy of a specific column or set of columns.\n\n##### Sample Answer\n\nAn index is a data structure that improves the speed of data retrieval operations in a database. It works by creating a sorted copy of specific columns, allowing for faster searching, sorting, and filtering of data. However, it may slow down data modification operations like insertions and deletions."
+    },
+    {
+      "question": "How would you optimize a backend application for performance",
+      "answer": "##### How to Approach\n\nTalk about techniques like caching, database indexing, load balancing, and profiling tools to identify and fix bottlenecks.\n\n##### Sample Answer\n\nTo optimize a backend application, I would start by implementing caching for frequently requested data to reduce database load. I would also optimize database queries by using indexes and ensure proper load balancing across servers. Additionally, I would use profiling tools to analyze the application’s performance and identify bottlenecks."
+    }
+  ]
+}
