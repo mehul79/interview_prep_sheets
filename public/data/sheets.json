@@ -21,6 +21,13 @@
     "file": "node-js-express-interview-questions.json"
   },
   {
+    "id": "backend-interview-questions",
+    "name": "Backend Interview Questions",
+    "description": "50 backend developer interview questions from roadmap.sh, spanning beginner fundamentals through advanced distributed-systems design.",
+    "count": 50,
+    "file": "backend-interview-questions.json"
+  },
+  {
     "id": "hr-interview-questions",
     "name": "HR Interview Questions",
     "description": "30 real HR interview questions across opening, motivation, behavioral, teamwork, culture-fit, and closing rounds, with the STAR framework and salary-negotiation guidance.",
