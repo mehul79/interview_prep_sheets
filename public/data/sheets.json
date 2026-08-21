@@ -28,6 +28,13 @@
     "file": "backend-interview-questions.json"
   },
   {
+    "id": "react-machine-coding",
+    "name": "React Machine Coding",
+    "description": "6 React machine-coding rounds solved the way you would under interview time pressure — one component, plain useState/useRef, no abstractions — each with a walkthrough, what the interviewer is really testing, and the follow-ups.",
+    "count": 6,
+    "file": "react-machine-coding.json"
+  },
+  {
     "id": "amazon-25",
     "name": "Amazon 25",
     "description": "25 coding interview questions asked of backend developers at Amazon, each with an approach hint and a sample answer.",
