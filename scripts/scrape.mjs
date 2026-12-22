@@ -50,6 +50,7 @@ const out = {
     question: q.question,
     answer: q.answer,
     difficulty: q.difficulty || null,
+    tags: [q.frequency, q.priority, ...(q.companyTypes || [])].filter(Boolean),
   })),
 };
 

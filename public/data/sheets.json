@@ -47,5 +47,12 @@
     "description": "30 real HR interview questions across opening, motivation, behavioral, teamwork, culture-fit, and closing rounds, with the STAR framework and salary-negotiation guidance.",
     "count": 30,
     "file": "hr-interview-questions.json"
+  },
+  {
+    "id": "python-interview-questions",
+    "name": "Python Interview Questions",
+    "description": "Comprehensive interview questions covering Python basics, advanced features, and best practices.",
+    "count": 40,
+    "file": "python-interview-questions.json"
   }
 ]
